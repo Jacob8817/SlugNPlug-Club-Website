@@ -9,6 +9,10 @@ SlugNPlug is a frontend project designed to present club activities, team member
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL-222222?style=flat-square&logo=threedotjs)
 ![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
+[![Live website](https://img.shields.io/badge/Live%20website-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://slugnplug.vercel.app/#)
+
+**Live demo:** [slugnplug.vercel.app](https://slugnplug.vercel.app/#)
+
 ## Features
 
 - Splash screen and client-side navigation.
@@ -125,7 +129,7 @@ npm run build
 npm run preview
 ```
 
-The production build is generated in `dist/`. Configure your static hosting provider to serve `index.html` for client-side routes. Ensure the Firebase configuration is present at build time and that Firestore access is appropriate for public website content.
+The website is hosted on [Vercel](https://slugnplug.vercel.app/#). The production build is generated in `dist/`. Configure your static hosting provider to serve `index.html` for client-side routes. Ensure the Firebase configuration is present at build time and that Firestore access is appropriate for public website content.
 
 ## Project scope
 
